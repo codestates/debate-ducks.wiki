@@ -61,10 +61,10 @@
 
 ### Git Rule
  - dev에서 브랜치 생성
- - feature 브랜치(branch)에서 작업, hotfix
+ - feat 브랜치(branch)에서 작업, hotfix
  - dev와 main에 직접 푸시 X / 풀 리퀘스트 O
- - 병합 후, 로컬과 원격에 있는 feature 브랜치 삭제
- - feature 브랜치의 빌드 검사 / 코드 스타일 체크 등 모든 테스트 통과 검증 후 Pull Request
+ - 병합 후, 로컬과 원격에 있는 feat 브랜치 삭제
+ - feat 브랜치의 빌드 검사 / 코드 스타일 체크 등 모든 테스트 통과 검증 후 Pull Request
  - .gitIgnore 사용
 
 ### Git Message Rule
@@ -133,7 +133,7 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
 | --- | --- | --- | 
 | main | main | 프로덕션 스냅샷 가장 최신에 배포 된 버전 |
 | dev | dev | 릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정 |
-| feature | feature/이슈번호-이름 ex)feature/1-branch-name | dev에 병합 | 
+| feat | feat/이슈번호-이름 ex)feat/1-branch-name | dev에 병합 | 
 | hotfix | hotfix/이슈번호, ex)hotfix/#911 | main에 병합 |
 
 ![](https://user-images.githubusercontent.com/61301574/131607944-412f6d1e-b851-4d0a-9e2b-2eff09bc9e5e.jpeg)
