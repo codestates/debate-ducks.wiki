@@ -1,6 +1,6 @@
 ### Communication Rules
 
- - 프로젝트 관련 이슈는 repository의 issue 혹은 discussion에 공유
+ - 프로젝트 관련 이슈는 Repository의 Issue 혹은 Discussion에 공유
  - 그 외의 공유 사항은 디스코드 혹은 채팅방에 공유
  - 의사결정 시 팀원 모두 토의에 참가
  - 토의 진행 후 결정이 나지 않을 시 다수결로 결정(동률일 시 사다리 타기로 결정)
