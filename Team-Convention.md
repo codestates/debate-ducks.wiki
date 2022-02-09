@@ -63,7 +63,6 @@
  - dev에서 feat 및 hotfix 브랜치 생성
  - feat 및 hotfix에서 작업
  - Original Repository에 직접 푸시 X / 풀 리퀘스트 O
- - 풀 리퀘스트 전 테스트
  - 병합 후 로컬과 원격에 있는 feat 및 hotfix 브랜치 삭제
  - .gitIgnore
    ```
