@@ -49,9 +49,9 @@
 
 ### Module Version
 
-| node | v16.13.0 |
+| **node** | **v16.13.0** |
 | --- | --- |
-| npm | v8.1.0 |
+| **npm** | **v8.1.0** |
 
 ### Etc.
 - var 사용 금지, const 우선 사용
