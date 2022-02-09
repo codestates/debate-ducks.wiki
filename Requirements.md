@@ -1,0 +1,10 @@
+# Bare-Minimum
+- 
+
+
+# Advanced
+- 
+
+
+# Nightmare
+- 
