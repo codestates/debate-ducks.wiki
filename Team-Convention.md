@@ -66,7 +66,7 @@
  - 풀 리퀘스트 전 테스트
  - 병합 후 로컬과 원격에 있는 feat 및 hotfix 브랜치 삭제
  - .gitIgnore
-   ```json
+   ```
    node_modules
    .DS_Store
    .env
