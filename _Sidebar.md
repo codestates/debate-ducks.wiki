@@ -13,7 +13,7 @@
   
   🗓 [Todo List](https://github.com/codestates/debate-ducks/wiki/Todo-list)
   
-  📚 [Stack](https://github.com/codestates/HiBye/debate-ducks/Architecture-Diagram)
+  📚 [Stack](https://github.com/codestates/debate-ducks/Architecture-Diagram)
 
   ✏️ [Wireframe](https://github.com/codestates/debate-ducks/wiki/Wireframe)
 
