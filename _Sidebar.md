@@ -7,6 +7,7 @@
   ☝️ [Convention](https://github.com/codestates/debate-ducks/wiki/Team-Convention)
 
   📐 [Rules](https://github.com/codestates/debate-ducks/wiki/Team-Rules)
+
 - SR
 
   ✅ [Requirements](https://github.com/codestates/debate-ducks/wiki/Requirements)
@@ -14,6 +15,8 @@
   🗓 [Todo List](https://github.com/codestates/debate-ducks/wiki/Todo-list)
   
   📚 [Stack](https://github.com/codestates/debate-ducks/wiki/Architecture-Diagram)
+
+  ⍰ [Information Architecture](https://github.com/codestates/debate-ducks/wiki/Information-Architecture-Diagram)
 
   ✏️ [Wireframe](https://github.com/codestates/debate-ducks/wiki/Wireframe)
 
