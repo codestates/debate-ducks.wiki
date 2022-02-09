@@ -60,21 +60,21 @@
 # Git Rules
 
 ### Git
- - dev에서 브랜치 생성
+ - dev에서 feat 및 hotfix 브랜치 생성
  - feat 및 hotfix에서 작업
- - dev와 main에 직접 푸시 X / 풀 리퀘스트 O
- - 병합 후, 로컬과 원격에 있는 feat 브랜치 삭제
- - feat 브랜치의 빌드 검사 / 코드 스타일 체크 등 모든 테스트 통과 검증 후 Pull Request
+ - Original Repository에 직접 푸시 X / 풀 리퀘스트 O
+ - 풀 리퀘스트 전 테스트
+ - 병합 후 로컬과 원격에 있는 feat 및 hotfix 브랜치 삭제
  - .gitIgnore
-  ```json
-  node_modules
-  .DS_Store
-  .env
-  *.pem
-  client/build
-  seeders
-  package-lock.json
-  ```
+   ```json
+   node_modules
+   .DS_Store
+   .env
+   *.pem
+   client/build
+   seeders
+   package-lock.json
+   ```
 
 ### Git Message
 - 커밋 타입을 [ ] 안에 넣고 한칸 띄워서 제목 작성
