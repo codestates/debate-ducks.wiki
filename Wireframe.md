@@ -63,15 +63,24 @@
 
 ## Point Ranking
 ![Point Ranking](https://user-images.githubusercontent.com/25292654/153800669-4a7f6822-1e1c-41b9-b5f5-c93c43439971.png)
+
+## Vote Rank
 ![Vote Rank](https://user-images.githubusercontent.com/25292654/153800721-b48158da-65e1-4508-b44d-27305639a0eb.png)
+
+## Vote Ranking
 ![Vote Ranking](https://user-images.githubusercontent.com/25292654/153800724-1ce0cb3c-d29c-4bf9-9069-14abaa4adbdf.png)
 
+## Tag in active
 ![Tag in active](https://user-images.githubusercontent.com/25292654/153800793-bf4d4a84-ddf0-4fb1-8cbc-03b90f9fc388.png)
+
+## Tag
 ![Tag](https://user-images.githubusercontent.com/25292654/153800795-da65580a-6c22-4d08-b855-016a278121e1.png)
 
+## Profile Theme
 ![Profile Theme 1](https://user-images.githubusercontent.com/25292654/153800808-f1c7b48f-c49f-4784-ac45-e662367bb902.png)
 ![Profile Theme 2](https://user-images.githubusercontent.com/25292654/153800810-7eb70335-bd25-45ad-986d-6e08164bbe68.png)
 ![Profile Theme 3](https://user-images.githubusercontent.com/25292654/153800813-7f24ef87-8d4b-4748-8586-8bd18fa7d4e5.png)
 
+## More Button
 ![More Button](https://user-images.githubusercontent.com/25292654/153800838-b1926880-b85a-4035-9785-fb7937761b29.png)
 
