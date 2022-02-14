@@ -24,4 +24,4 @@
 
   📊 [DB schema](https://github.com/codestates/debate-ducks/wiki/DB-schema)
 
-  📭 [API](https://app.gitbook.com/s/hbJHE3sKp4GQwLnHPhQV/reference/api-reference/hibye)
+  📭 [API]()
