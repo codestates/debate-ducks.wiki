@@ -86,3 +86,6 @@
 ## More Button
 ![More Button](https://user-images.githubusercontent.com/25292654/153800838-b1926880-b85a-4035-9785-fb7937761b29.png)
 
+## Main Colors
+![Debate-ducks-colors](https://user-images.githubusercontent.com/75408145/153839178-cc399534-f40b-4d3d-87ed-72d74fbe08ac.png)
+
