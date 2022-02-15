@@ -24,6 +24,6 @@
 
   📊 [DB schema](https://github.com/codestates/debate-ducks/wiki/DB-schema)
 
-  📭 [API]()
+  📭 [API](https://app.gitbook.com/s/KwJp7C9bOEm81irpSAfF/debate-ducks-api-reference)
 
   ❌ [Flow Chart](https://github.com/codestates/debate-ducks/wiki/Flow-Chart)
