@@ -1,3 +1,4 @@
+## [Excel Link](https://docs.google.com/spreadsheets/d/15ODURTOh8E1mSludMgKKZDFyTFnBIU4WJKduxbGxzg4/edit#gid=0)
 # 미완성 작성중입니다.
 
 | Category   | Description \[페이지\], \[모달\], <버튼>                                                                                                                                                                                                           | Requirement | Back | Difficulty |
