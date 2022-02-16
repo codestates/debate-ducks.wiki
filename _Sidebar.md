@@ -16,7 +16,7 @@
   
   📚 [Stack](https://github.com/codestates/debate-ducks/wiki/Architecture-Diagram)
 
-  ⍰ [Information Architecture](https://github.com/codestates/debate-ducks/wiki/Information-Architecture-Diagram)
+  🗺 [Information Architecture](https://github.com/codestates/debate-ducks/wiki/Information-Architecture-Diagram)
 
   ✏️ [Wireframe](https://github.com/codestates/debate-ducks/wiki/Wireframe)
 
