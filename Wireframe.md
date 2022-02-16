@@ -1,4 +1,4 @@
-# [FIGMA LINK](https://www.figma.com/file/OP4shiD9KYq463zkriv5mV/Final-Project?node-id=0%3A1)
+> 🔗 [FIGMA LINK](https://www.figma.com/file/OP4shiD9KYq463zkriv5mV/Final-Project?node-id=0%3A1)
 
 ## Main Page
 ![Main](https://user-images.githubusercontent.com/25292654/153800049-ac2cc886-9c5c-46c8-a1bb-5a443ceb0a11.png)
