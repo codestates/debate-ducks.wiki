@@ -9,7 +9,7 @@
   🗺 [Site Map](https://github.com/codestates/debate-ducks/wiki/Information-Architecture-Diagram)  
   📈 [Flow Chart](https://github.com/codestates/debate-ducks/wiki/Flow-Chart)  
   📝 [Wireframe](https://github.com/codestates/debate-ducks/wiki/Wireframe)  
-  🖌 [Prototype](https://github.com/codestates/debate-ducks/wiki/Prototype)  
+  📋 [Prototype](https://github.com/codestates/debate-ducks/wiki/Prototype)  
   📊 [DB schema](https://github.com/codestates/debate-ducks/wiki/DB-schema)  
   🏷 [API](https://github.com/codestates/debate-ducks/wiki/API-Docs)  
   📚 [Stack](https://github.com/codestates/debate-ducks/wiki/Architecture-Diagram)  
