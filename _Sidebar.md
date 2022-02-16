@@ -1,8 +1,8 @@
 - [Home](https://github.com/codestates/debate-ducks/wiki/)  
 - Team  
   👩🏻‍💻 [Members](https://github.com/codestates/debate-ducks/wiki/Team-members)  
-  📌 [Convention](https://github.com/codestates/debate-ducks/wiki/Team-Convention)  
   📐 [Rules](https://github.com/codestates/debate-ducks/wiki/Team-Rules)  
+  📌 [Convention](https://github.com/codestates/debate-ducks/wiki/Team-Convention)  
 - SR  
   ✅ [Requirements](https://github.com/codestates/debate-ducks/wiki/Requirements)  
   🗓 [Todo List](https://github.com/codestates/debate-ducks/wiki/Todo-list)  
