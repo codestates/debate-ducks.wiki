@@ -1,1 +1,1 @@
-![Final Project - 🗺 Sitemap (1)](https://user-images.githubusercontent.com/25292654/153805362-308a390c-95b4-4c8c-9a77-607a09d12f8d.jpg)
+![Sitemap](https://user-images.githubusercontent.com/84524514/154205197-30625b41-3011-4d7c-a5ba-f6665abf3308.jpg)
