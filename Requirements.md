@@ -1,4 +1,4 @@
-😊Minimum Requirements (Bare-minimum)
+## 😊Minimum Requirements (Bare-minimum)
 
 1.유저 CRUD
 
@@ -32,12 +32,16 @@
 6.기기 최적화
 - 반응형 구현
 
-🤓Intermediate
+<br />
+
+## 🤓Intermediate
 - 유저가 작성한 글에 댓글이 달렸을 경우 알림 기능
 - 타 유저 (토론자) 프로필에 hover시 UserStat 표시 기능
 - Dark mode, White mode
 
-😱Advanced
+<br />
+
+## 😱Advanced
 - 그룹 토론
 - 메타버스 (버츄얼 아바타 생성)
 - 실시간 채팅
