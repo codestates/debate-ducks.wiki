@@ -12,4 +12,4 @@
   📋 [Prototype](https://github.com/codestates/debate-ducks/wiki/Prototype)  
   📊 [DB schema](https://github.com/codestates/debate-ducks/wiki/DB-schema)  
   🏷 [API](https://github.com/codestates/debate-ducks/wiki/API-Docs)  
-  📚 [Tech Stack](https://github.com/codestates/debate-ducks/wiki/Teck-Stack)  
+  📚 [Tech Stack](https://github.com/codestates/debate-ducks/wiki/Tech-Stack)  
