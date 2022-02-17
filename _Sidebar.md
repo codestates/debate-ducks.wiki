@@ -6,7 +6,7 @@
 - SR  
   ✅ [Requirements](https://github.com/codestates/debate-ducks/wiki/Requirements)  
   🗓 [Todo List](https://github.com/codestates/debate-ducks/wiki/Todo-list)  
-  🗺 [Site Map](https://github.com/codestates/debate-ducks/wiki/Information-Architecture-Diagram)  
+  🗺 [Site Map](https://github.com/codestates/debate-ducks/wiki/Sitemap)  
   📈 [Flow Chart](https://github.com/codestates/debate-ducks/wiki/Flow-Chart)  
   📝 [Wireframe](https://github.com/codestates/debate-ducks/wiki/Wireframe)  
   📋 [Prototype](https://github.com/codestates/debate-ducks/wiki/Prototype)  
