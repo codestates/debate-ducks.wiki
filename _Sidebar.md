@@ -6,10 +6,10 @@
 - SR  
   ✅ [Requirements](https://github.com/codestates/debate-ducks/wiki/Requirements)  
   🗓 [Todo List](https://github.com/codestates/debate-ducks/wiki/Todo-list)  
-  🗺 [Site Map](https://github.com/codestates/debate-ducks/wiki/Sitemap)  
+  🗺 [Sitemap](https://github.com/codestates/debate-ducks/wiki/Sitemap)  
   📈 [Flow Chart](https://github.com/codestates/debate-ducks/wiki/Flow-Chart)  
   📝 [Wireframe](https://github.com/codestates/debate-ducks/wiki/Wireframe)  
   📋 [Prototype](https://github.com/codestates/debate-ducks/wiki/Prototype)  
   📊 [DB schema](https://github.com/codestates/debate-ducks/wiki/DB-schema)  
   🏷 [API](https://github.com/codestates/debate-ducks/wiki/API-Docs)  
-  📚 [Stack](https://github.com/codestates/debate-ducks/wiki/Architecture-Diagram)  
+  📚 [Tech Stack](https://github.com/codestates/debate-ducks/wiki/Teck-Stack)  
