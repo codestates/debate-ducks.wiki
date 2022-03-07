@@ -35,7 +35,10 @@
     </details>
     <details>
     <summary>Page</summary>
-    <div>- 개시글 생성, 삭제, 수정</div>
+    <div>- 마이 페이지</div>
+    <div>- 게시글 생성 페이지</div>
+    <div>- 게시글 수정 페이지</div>
+    <div>- 개시글 삭제 기능</div>
     <div>- 에러 페이지</div>
     </details>
 
