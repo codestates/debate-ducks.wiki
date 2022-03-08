@@ -10,4 +10,5 @@
   📝 [Wireframe](https://github.com/codestates/debate-ducks/wiki/Wireframe)  
   📊 [DB schema](https://github.com/codestates/debate-ducks/wiki/DB-schema)  
   🏷 [API Docs](https://github.com/codestates/debate-ducks/wiki/API-Docs)  
+  🔨 [Tech Architecture](https://github.com/codestates/debate-ducks/wiki/Tech-Architecture)  
   📚 [Tech Stack](https://github.com/codestates/debate-ducks/wiki/Tech-Stack)  
