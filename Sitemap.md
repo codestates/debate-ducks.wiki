@@ -1,1 +1,0 @@
-![Sitemap](https://user-images.githubusercontent.com/84524514/154205197-30625b41-3011-4d7c-a5ba-f6665abf3308.jpg)
