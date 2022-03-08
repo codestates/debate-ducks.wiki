@@ -5,7 +5,6 @@
   📌 [Convention](https://github.com/codestates/debate-ducks/wiki/Team-Convention)  
 - SR  
   ✅ [Requirements](https://github.com/codestates/debate-ducks/wiki/Requirements)  
-  🗓 [Todo List](https://github.com/codestates/debate-ducks/wiki/Todo-list)  
   🗺 [Sitemap](https://github.com/codestates/debate-ducks/wiki/Sitemap)  
   📈 [Flow Chart](https://github.com/codestates/debate-ducks/wiki/Flow-Chart)  
   📝 [Wireframe](https://github.com/codestates/debate-ducks/wiki/Wireframe)  
