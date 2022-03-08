@@ -2,7 +2,7 @@
 
 ![Final Project (1)](https://user-images.githubusercontent.com/84524514/157159532-9be1efca-0516-421f-b255-36a9df17d094.jpg)
 
-## SR
+## SR Phase
 
 ### Main
 ![Main](https://user-images.githubusercontent.com/84524514/154206341-e11cf15e-ffd1-499d-a812-b64d777f9d4e.jpg)
