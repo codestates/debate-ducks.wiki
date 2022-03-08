@@ -9,4 +9,4 @@
   📈 [Flow Chart](https://github.com/codestates/debate-ducks/wiki/Flow-Chart)  
   📝 [Wireframe](https://github.com/codestates/debate-ducks/wiki/Wireframe)  
   📊 [DB schema](https://github.com/codestates/debate-ducks/wiki/DB-schema)    
-  🔨 [Tech](https://github.com/codestates/debate-ducks/wiki/Tech)  
+  📚 [Tech](https://github.com/codestates/debate-ducks/wiki/Tech)  
