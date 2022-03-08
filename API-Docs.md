@@ -1,2 +1,0 @@
-## 시간에 쫓겨 많이 엉성하고 정리가 하나도 되지 않았습니다 .. 그래도 보고 피드백 주신다면 달게 받겠습니다. Swagger를 사용하여 API 명세를 진행하려 했으나 당장에 gitbook을 쓰고 개발 중 swagger로 바꾸는 작업을 여유가 된다면 진행하겠습니다.
-# [Gitbook Link](https://app.gitbook.com/s/KwJp7C9bOEm81irpSAfF/debate-ducks-api-reference)
