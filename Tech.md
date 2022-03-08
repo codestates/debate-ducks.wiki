@@ -11,7 +11,6 @@
 <img src="https://img.shields.io/badge/Axios-2480E6?style=for-the-badge&logo=A-Frame&logoColor=white"/>
 <img src="https://img.shields.io/badge/Web_RTC-333333?style=for-the-badge&logo=WebRTC&logoColor=white"/>
 <img src="https://img.shields.io/badge/AWS_SDK-232F3E?style=for-the-badge&logo=Amazon AWS&logoColor=white"/>
-<img src="https://img.shields.io/badge/Multer-339933?style=for-the-badge&logo=Node.js&logoColor=white"/>
 
 <br />
 
