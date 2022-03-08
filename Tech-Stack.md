@@ -23,4 +23,4 @@
 <img src="https://img.shields.io/badge/Amazon CLOUDFRONT-ffff4d?style=for-the-badge&logo=Amazon AWS&logoColor=black"/>
 <img src="https://img.shields.io/badge/Amazon ROUTE53-ff6666?style=for-the-badge&logo=Amazon AWS&logoColor=white"/>
 
-![Debate-ducks_1](https://user-images.githubusercontent.com/25292654/153828811-b22a5533-83b8-4a1f-87c9-be5a88c79024.png)
+
