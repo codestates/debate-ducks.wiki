@@ -1,7 +1,8 @@
 # DEBATE DUCKS
-> 키보드 배틀은 그만! 실시간 토론 플랫폼 DEBATE DUCKS
 
 ![white-debate-ducks-logo](https://user-images.githubusercontent.com/25292654/153126251-52ffb15e-9330-4ed8-8cba-d2d60192e3a6.png)
+
+> 키보드 배틀은 그만! 실시간 토론 플랫폼 DEBATE DUCKS
 
 - 언제 어디서나 쉬운 토론 참여!
 - 다양한 토론 주제!
