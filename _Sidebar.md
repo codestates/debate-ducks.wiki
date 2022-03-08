@@ -3,7 +3,7 @@
   👩🏻‍💻 [Members](https://github.com/codestates/debate-ducks/wiki/Team-members)  
   📐 [Rules](https://github.com/codestates/debate-ducks/wiki/Team-Rules)  
   📌 [Convention](https://github.com/codestates/debate-ducks/wiki/Team-Convention)  
-- SR  
+- Project  
   ✅ [Requirements](https://github.com/codestates/debate-ducks/wiki/Requirements)  
   🗺 [Sitemap](https://github.com/codestates/debate-ducks/wiki/Sitemap)  
   📈 [Flow Chart](https://github.com/codestates/debate-ducks/wiki/Flow-Chart)  
