@@ -2,6 +2,9 @@
 ![Debate-ducks_1](https://user-images.githubusercontent.com/25292654/153828811-b22a5533-83b8-4a1f-87c9-be5a88c79024.png)
 
 # Tech Stack
+
+![Final Project](https://user-images.githubusercontent.com/84524514/157167356-23bfd1c7-0353-48a7-a4e5-7371d6840ef0.jpg)
+
 ### Front-end
 
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=black"/>
