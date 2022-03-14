@@ -1,6 +1,6 @@
 ## [sangbong](https://github.com/ParkSangBong) : Team leader
   - Position : Back-end
-  - Stack : `Javascript`, `Node.js`, `Express`, `Sequelize`, `Mysql`, `AWS` `EC2`, `AWS RDS`, `AWS S3`, `AWS ELB`, `AWS CloudFront`, `AWS Route53`, `AWS ACM`
+  - Stack : `Javascript`, `Node.js`, `Express`, `Sequelize`, `Mysql`, `AWS EC2`, `AWS RDS`, `AWS S3`, `AWS ELB`, `AWS CloudFront`, `AWS Route53`, `AWS ACM`
 - Contributions
 
     <details>
