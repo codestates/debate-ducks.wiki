@@ -133,6 +133,6 @@ ex) 현재 브랜치에서 구글 소셜 로그인 기능이 정상적으로 동
 | Type | Pattern | Description |
 | --- | --- | --- | 
 | main | main | 프로덕션 스냅샷, 가장 최신에 배포 된 버전 |
-| developement | dev | 릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정 |
+| development | dev | 릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정 |
 | feature | feat/branch-name | dev에 병합, ex)feat/login | 
 | hotfix | hotfix/branch-name | dev에 병합, ex)hotfix/login |
